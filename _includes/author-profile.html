@@ -155,4 +155,9 @@
       {% endif %}      
     </ul>
   </div>
+  {% if page.url == "/" %}
+    <div class="author__visitor-map" role="group" aria-label="Visitor map">
+      <script defer id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=ffffff&amp;w=a&amp;t=tt&amp;d=pkMgpgBDgsmfC70jjuebTSbanuS8BOE1u0D0hkZyDeg"></script>
+    </div>
+  {% endif %}
 </div>

@@ -12,8 +12,6 @@ I am a third-year PhD student in Computer Science at the [University of Massachu
 
 My research focuses on foundation models, representation learning, generative modeling, model adaptation, and agentic systems. Molecular design and drug discovery are my primary application domains and provide challenging settings with large search and design spaces, expensive evaluation oracles, and limited labeled data. My recent work includes pretrained embedding-based retrieval and molecular generation, reward-guided post-training across autoregressive, masked-diffusion, and discrete-flow generative models, and active-learning workflows for large-scale scientific search. More broadly, I am interested in learning methods that transfer across models and tasks, particularly in settings involving heterogeneous data, expensive feedback, and iterative interaction with external tools.
 
-My current work is highlighted on the [Selected Projects]({{ base_path }}/projects/) page.
-
 Before coming to UMass Amherst, I completed my Master’s degree with distinction in Applied Computational Science and Engineering from [Imperial College London](https://www.imperial.ac.uk/) in 2024. I completed my master's thesis, "Hybrid CNN with Multimodal Data for Early Alzheimer's Disease Forecasting," with the supervision of Dr. [Madalina Fiterau](https://people.cs.umass.edu/~mfiterau/) and Dr. [James Percival](https://jrper.github.io/). I obtained a B.E. degree with distinction in Computer Science and Technology at [China Agricultural University](https://en.cau.edu.cn/) in 2023, and exchanged to the [University of California San Diego](https://ucsd.edu/) in 2021 (University and Professional Studies program).
 
 ---------
@@ -34,10 +32,8 @@ Before coming to UMass Amherst, I completed my Master’s degree with distinctio
 
 **2024.11** - Presenting a [poster](https://drive.google.com/file/d/1Yeundz3v_aF3I0SL-zGZEYj4sZT6EPJT/view?usp=sharing) at [New England Computer Vision (NECV) Workshop 2024](https://necv2024.github.io/), Yale University, New Haven, CT.
 
-
 ---------
 
-<hr>
+# Selected Publications
 
-<!-- Map widget -->
-<script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=600&t=tt&d=pkMgpgBDgsmfC70jjuebTSbanuS8BOE1u0D0hkZyDeg'></script>
+{% include selected-publications.html %}
