@@ -1,12 +1,13 @@
+#news,
 #selected-publications {
   scroll-margin-top: calc(#{$masthead-height} + 1rem);
 }
 
 .publication {
   display: grid;
-  grid-template-columns: clamp(150px, 32%, 320px) minmax(0, 1fr);
+  grid-template-columns: clamp(64px, 15%, 106px) minmax(0, 1fr);
   align-items: start;
-  gap: 1.1rem;
+  gap: 0.9rem;
   padding: 1rem 0;
   border-bottom: 1px solid $border-color;
 }
@@ -53,17 +54,5 @@
 
   &:hover, &:focus {
     text-decoration: underline;
-  }
-}
-
-@include breakpoint(max-width $small) {
-  .publication {
-    display: block;
-  }
-
-  .publication__thumbnail {
-    width: 100%;
-    max-width: 26rem;
-    margin-bottom: 0.6rem;
   }
 }

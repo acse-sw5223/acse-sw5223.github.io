@@ -13,7 +13,10 @@
               {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            {% comment %}Let section links use the heading's CSS scroll margin under the fixed masthead.{% endcomment %}
+            <li class="masthead__menu-item">
+              <a href="{{ domain }}{{ link.url }}"{% if link.url contains '#' %} data-ss-opts='{"excludeWithin":[".masthead"]}'{% endif %}>{{ link.title }}</a>
+            </li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
