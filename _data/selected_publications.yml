@@ -3,7 +3,7 @@
   authors: [Shiyun Wa, Yifei Wang, Anna G. Green, Simone Sciabola, Ye Wang]
   venue: arXiv preprint
   year: 2026
-  summary: EW-SFT adapts autoregressive, masked-diffusion, and discrete-flow molecular generators by selecting high-scoring molecules and fine-tuning each model with its own pretraining loss.
+  summary: EW-SFT adapts autoregressive, masked-diffusion, and discrete-flow molecular generators by selecting genetically evolved molecules and fine-tuning each model with its own pretraining loss.
   image: ew-sft.webp
   figure: /images/publications/ew-sft.pdf
   paper: https://arxiv.org/abs/2609.00189
@@ -12,7 +12,7 @@
   authors: [Shiyun Wa, Yifei Wang, Simone Sciabola, Ye Wang]
   venue: ICML AI4Science Workshop
   year: 2026
-  summary: Distances between pretrained molecular embeddings rank compounds for ligand-based screening and guide molecular generation without task-specific training.
+  summary: Distances between frozen pretrained molecular embeddings highly correlate with established molecular similarity measures and can rank compounds for ligand-based virtual screening and guide molecular generation.
   image: ped.webp
   figure: /images/publications/ped.pdf
   paper: https://arxiv.org/abs/2604.24474
@@ -23,7 +23,7 @@
   authors: [Yifei Wang, Nupur Bansal, Shiyun Wa, Simone Sciabola, Ye Wang]
   venue: WIREs Computational Molecular Science
   year: 2026
-  summary: We review how machine learning changes three parts of virtual screening — scoring compounds, searching large libraries, and designing new molecules.
+  summary: A review of how machine learning changes three parts of virtual screening — ML-based scoring functions, efficient search algorithms, and generative molecular design.
   image: virtual-screening-review.webp
   figure: /images/publications/virtual-screening-review.jpg
   paper: https://doi.org/10.1002/wcms.70084
@@ -43,7 +43,7 @@
   equal_contributors: [Nelson Evbarunegbe, Shiyun Wa]
   venue: Journal of Chemical Information and Modeling
   year: 2026
-  summary: MycoPermeNet-v2 combines molecular descriptors, graph embeddings, and self-distillation to predict which compounds can cross the mycomembrane when labeled data are scarce.
+  summary: MycoPermeNet-v2 combines molecular descriptors, graph embeddings, and noisy student self-distillation to predict molecular permeability under limited labeled data.
   image: mycopermenet-v2.svg
   paper: https://doi.org/10.1021/acs.jcim.5c02435
   code: https://github.com/SAGE-Lab-UMass/MycoPermeNet-v2-pub
